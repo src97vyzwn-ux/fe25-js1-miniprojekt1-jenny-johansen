@@ -18,5 +18,9 @@ Sen provade jag olika font storlekar tills det kändes rätt för mig.
 
 Jag tror iallafall att jag har tagit med allt som finns på krav-listan men det återstår att see.
 
+## Fick handledning
+Upptäckte att i processen att förenkla saker så har jag översett att jag har överkomplicerat min kod och lagt till extra for-loop som inte alls var nödvändig. Med hjälp av handledning har jag kunnat förenkla koden och skalat bort onödigt kod så min kod gick från över 60 rader till 45 rader. Det är nästan 20 rader mindre än innan och det hade jag inte ens märkt trots att jag har spenderat mycket av min tid till att titta igenom min kod.
+Dessutom fick jag hjälp att reducera min styling och förstod det mer.
+
 
 == *Skrev denna README för skojs skull men också för att minnas själv hur jag har tänkt och tyckt.* ==

@@ -27,3 +27,13 @@ ul {
 .letters {
     text-align: right;
 }
+
+.purple{
+    background-color: hsl(240, 71%, 80%);
+    color: white;
+}
+
+.black {
+    background-color: black;
+    color: white;
+}

@@ -14,9 +14,9 @@ const secEl = document.createElement("section");
 document.body.appendChild(secEl);
 
 const liData = [
-  { className: "numbers", items: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] },
-  { className: "revNum", items: [9, 8, 7, 6, 5, 4, 3, 2, 1, 0] },
-  { className: "letters", items: [ "ett", "två", "tre", "fyra", "fem", "sex", "sju", "åtta", "nio", "tio"] },
+  { className: 'numbers', items: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] },
+  { className: 'revNum', items: [9, 8, 7, 6, 5, 4, 3, 2, 1, 0] },
+  { className: 'letters', items: [ 'ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'] },
 ];
 
 for (let i = 0; i < liData.length; i++) {
@@ -28,32 +28,16 @@ for (let i = 0; i < liData.length; i++) {
     const liEl = document.createElement("li");
     ulEl.appendChild(liEl);
     liEl.innerText = liData[i].items[j];
-  }
 
-  const liItems = ulEl.children;
-  const currentClass = liData[i].className;
-
-  for (let k = 0; k < liItems.length; k++) {
-    const itemValue = liData[i].items[k];
-    const li = liItems[k];
-
-    switch (currentClass) {
-      case 'numbers':
-      case 'revNum':
-      case 'letters':
-        if (currentClass === "numbers" && itemValue === 4 || currentClass === "revNum" && itemValue === 8 || currentClass === "letters" && itemValue === "sex") {
-          li.style = "background-color: hsl(240, 71%, 80%)";
-          li.style.color = "white";
-        }
-        else if (itemValue % 2 === 0 || currentClass === "letters" && k % 2 === 0) {
-          li.style.backgroundColor = "black";
-          li.style.color = "white";
-        }
-        
-      case "letters":
-        if (itemValue === "sex") {
-          li.style.color = "black";
-        }
-    } 
+    if (liData[i].className === 'numbers' && liData[i].items[j] === 4 || liData[i].className === 'revNum' && liData[i].items[j] === 8 ) {
+      liEl.className = 'purple';
+    }
+    else if (liData[i].items[j] % 2 === 0 || liData[i].className === 'letters' && j % 2 === 0) {
+      liEl.className = 'black';
+    }
+    else if (liData[i].className === 'letters' && liData[i].items[j] === "sex") {
+      liEl.className = 'purple';
+      liEl.style.color = 'black';
+    }
   }
 }
